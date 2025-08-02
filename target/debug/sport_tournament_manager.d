@@ -1,0 +1,1 @@
+C:\Users\PaciFic\RustroverProjects\r\sport_tournament_manager\target\debug\sport_tournament_manager.exe: C:\Users\PaciFic\RustroverProjects\r\sport_tournament_manager\src\main.rs C:\Users\PaciFic\RustroverProjects\r\sport_tournament_manager\src\team.rs
